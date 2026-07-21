@@ -44,7 +44,7 @@ obj.setnchannels(CHANNELS) #sets attributes from above
 obj.setsampwidth(pa.get_sample_size(FORMAT))
 obj.setframerate(RATE)
 obj.writeframes(b''.join(frames))
-obj.close( #saves all your work
+obj.close() #saves all your work
 
 
 #graphing functionality below this line
